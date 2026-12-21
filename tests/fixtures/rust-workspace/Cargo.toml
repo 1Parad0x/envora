@@ -1,0 +1,4 @@
+[workspace]
+members = ["member"]
+[workspace.package]
+rust-version = "1.80"

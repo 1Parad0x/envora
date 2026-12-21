@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:17
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_PASSWORD: ${ORBIT_PASSWORD:?supply a value}
+    env_file: .env.db
+  web:
+    build: .
+    ports:
+      - "${ORBIT_PORT:-3000}:3000"
+      - "127.0.0.1:8080:80"
+      - target: 80
+        published: "8081"
+  cache:
+    image: redis
+    profiles: [extras]
+    ports: ["6379:6379"]

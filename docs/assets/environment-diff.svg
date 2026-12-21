@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="834" height="506" viewBox="0 0 834 506" role="img">
+<title>A comparison between two synthetic environments</title>
+<rect width="100%" height="100%" rx="14" fill="#111923"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" xml:space="preserve">
+<text x="25" y="40" fill="#acf0c9">$ envora diff working.json broken.json</text>
+<text x="25" y="74" fill="#dbe6f5">  envora  Environment comparison</text>
+<text x="25" y="97" fill="#dbe6f5">  Baseline (-) First snapshot</text>
+<text x="25" y="120" fill="#dbe6f5">  Target (+) Second snapshot</text>
+<text x="25" y="143" fill="#dbe6f5">  Project identity is unverified. Compare the same checkout and scan options.</text>
+<text x="25" y="177" fill="#ff9095">  BLOCKER</text>
+<text x="25" y="200" fill="#dbe6f5">    runtimes / Node.js</text>
+<text x="25" y="223" fill="#ff9b9b">      − 22.14.0 (requires &gt;=22)</text>
+<text x="25" y="246" fill="#80e0b0">      + 18.20.4 (requires &gt;=22) [incompatible]</text>
+<text x="25" y="269" fill="#dbe6f5">      Target version violates the requirement.</text>
+<text x="25" y="292" fill="#dbe6f5">    environment / DATABASE_URL</text>
+<text x="25" y="315" fill="#ff9b9b">      − Present [required]</text>
+<text x="25" y="338" fill="#80e0b0">      + Missing [required]</text>
+<text x="25" y="361" fill="#dbe6f5">      Variable is absent or empty on the target.</text>
+<text x="25" y="395" fill="#dbe6f5">  2 differences / 2 potential blockers</text>
+<text x="25" y="429" fill="#76d5fa">  NEXT STEPS</text>
+<text x="25" y="452" fill="#dbe6f5">  1. Select a version that satisfies the declared range.</text>
+<text x="25" y="475" fill="#dbe6f5">  2. Supply required settings through a trusted channel.</text>
+</g>
+</svg>

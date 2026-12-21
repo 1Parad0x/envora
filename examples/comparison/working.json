@@ -1,0 +1,71 @@
+{
+  "kind": "envora.snapshot",
+  "schema_version": 1,
+  "envora_version": "0.1.0",
+  "private": false,
+  "recursive": false,
+  "platform": {
+    "os": "linux",
+    "architecture": "x86_64"
+  },
+  "scopes": [
+    {
+      "id": ".",
+      "stacks": [
+        "config",
+        "environment",
+        "node"
+      ],
+      "incomplete": false,
+      "checks": [
+        {
+          "category": "runtimes",
+          "name": "node",
+          "state": "available",
+          "policy": "required",
+          "version": "22.14.0",
+          "requirements": [
+            ">=22"
+          ]
+        },
+        {
+          "category": "managers",
+          "name": "npm",
+          "state": "available",
+          "policy": "required",
+          "version": "10.9.2"
+        },
+        {
+          "category": "dependencies",
+          "name": "node",
+          "state": "local",
+          "policy": "advisory"
+        },
+        {
+          "category": "environment",
+          "name": "DATABASE_URL",
+          "state": "present",
+          "policy": "required"
+        },
+        {
+          "category": "environment",
+          "name": "SENTRY_DSN",
+          "state": "present",
+          "policy": "optional"
+        },
+        {
+          "category": "services",
+          "name": "postgresql:5432",
+          "state": "reachable",
+          "policy": "required"
+        },
+        {
+          "category": "ports",
+          "name": "tcp:3000",
+          "state": "refused",
+          "policy": "free"
+        }
+      ]
+    }
+  ]
+}

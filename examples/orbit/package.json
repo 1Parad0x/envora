@@ -1,0 +1,6 @@
+{
+  "name": "orbit",
+  "engines": { "node": ">=18 <20", "npm": ">=8" },
+  "dependencies": { "express": "^5.0.0" },
+  "scripts": { "dev": "node app.js" }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="665" viewBox="0 0 914 665" role="img">
+<title>Envora checking the Orbit example</title>
+<rect width="100%" height="100%" rx="14" fill="#111923"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" xml:space="preserve">
+<text x="25" y="40" fill="#acf0c9">$ envora</text>
+<text x="25" y="74" fill="#dbe6f5">  envora v0.1.0</text>
+<text x="25" y="97" fill="#dbe6f5">  orbit Node.js + Python + Environment</text>
+<text x="25" y="131" fill="#76d5fa">  PROJECT</text>
+<text x="25" y="154" fill="#a7b8cc">  i Scripts         1 declared. None executed. (package.json)</text>
+<text x="25" y="188" fill="#76d5fa">  RUNTIMES</text>
+<text x="25" y="211" fill="#ff9095">  ✗ Node.js         26.15.0 does not satisfy &gt;=18 &lt;20 (package.json) [ED002]</text>
+<text x="25" y="234" fill="#70ddb3">  ✓ Python          3.14.10 satisfies &gt;=3.10 (pyproject.toml)</text>
+<text x="25" y="268" fill="#76d5fa">  PACKAGE MANAGERS</text>
+<text x="25" y="291" fill="#70ddb3">  ✓ npm             12.2.3 satisfies &gt;=8 (package.json)</text>
+<text x="25" y="325" fill="#76d5fa">  DEPENDENCIES</text>
+<text x="25" y="348" fill="#f8c679">  ! Packages</text>
+<text x="25" y="371" fill="#dbe6f5">    No local installation marker. Dependencies may be hoisted. (package.json) [ED012]</text>
+<text x="25" y="394" fill="#a7b8cc">  i Python venv     No local virtual environment detected.</text>
+<text x="25" y="428" fill="#76d5fa">  ENVIRONMENT</text>
+<text x="25" y="451" fill="#a7b8cc">  i .env            No local value file. Checking process variables.</text>
+<text x="25" y="474" fill="#f8c679">  ! ORBIT_DATABASE_URL  Missing. (.env.example) [ED021]</text>
+<text x="25" y="508" fill="#dbe6f5">  1 failed / 2 warnings / 2 passed / 3 info</text>
+<text x="25" y="542" fill="#76d5fa">  NEXT STEPS</text>
+<text x="25" y="565" fill="#dbe6f5">  1. Select a compatible version in your version manager.</text>
+<text x="25" y="588" fill="#dbe6f5">  2. In a trusted checkout, review and run npm install.</text>
+<text x="25" y="611" fill="#dbe6f5">  3. Consider python3 -m venv .venv in a trusted checkout.</text>
+<text x="25" y="634" fill="#dbe6f5">  4. Review missing or empty names and supply needed values securely.</text>
+</g>
+</svg>

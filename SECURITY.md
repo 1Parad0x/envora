@@ -15,7 +15,7 @@ For a first look at an unfamiliar checkout, use `envora detect .` or `envora che
 
 Project inputs are limited to 512 KiB per file, snapshots to 4 MiB, configurations to 64 KiB, dotenv parsing to 512 keys per file and configured value files to eight. Compose parsing limits depth, events and aliases. The scanner inspects up to 64 services per document, 32 mappings per service and 256 substitution names per document. Recursive discovery visits at most 10,000 directory entries and defaults to five levels and 64 nested projects. The CLI allows up to 12 levels and 128 nested projects.
 
-Each tool is probed once per invocation with a default two-second deadline (1–15 seconds) and 4 KiB of stdout. Timeout handling kills and reaps the direct child. It does not manage process trees. TCP probes use 120 ms per address with a maximum of 32 distinct ports per run. Linux listener attribution is best effort for explicit port queries and uses same-user socket metadata without reading command lines.
+Each tool is probed once per invocation with a default two-second deadline (1–15 seconds) and 4 KiB of stdout. Timeout handling kills and reaps the direct child. It does not manage process trees. TCP probes allow up to three seconds per address on Windows and 120 ms elsewhere, with a maximum of 32 distinct ports per run. Windows may retry closed ports. Use `--no-network` for a faster static scan. Linux listener attribution is best effort for explicit port queries and uses same-user socket metadata without reading command lines.
 
 ## Reporting a concern
 

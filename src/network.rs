@@ -19,7 +19,14 @@ enum Observation {
     Unchecked,
 }
 fn connect(ip: IpAddr, port: u16) -> Observation {
-    match TcpStream::connect_timeout(&(ip, port).into(), Duration::from_millis(120)) {
+    // Windows may retry a refused loopback connection before reporting it.
+    // Keep an actual timeout inconclusive on every platform.
+    let deadline = if cfg!(windows) {
+        Duration::from_secs(3)
+    } else {
+        Duration::from_millis(120)
+    };
+    match TcpStream::connect_timeout(&(ip, port).into(), deadline) {
         Ok(_) => Observation::Accepted,
         Err(e) => match e.kind() {
             ErrorKind::ConnectionRefused => Observation::Refused,
